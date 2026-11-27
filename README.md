@@ -7,4 +7,5 @@ WILARCH is a simple CPU architecture designed to be efficient and low cost.
 - [ ] Doc
 - [x] info.yaml
 - [ ] Write-up
+- [x] Github Action
 - [ ] Submit
