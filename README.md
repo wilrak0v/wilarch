@@ -3,7 +3,8 @@ WILARCH is a simple CPU architecture designed to be efficient and low cost.
 
 ## TODO
 - [x] CPU Verilog
-- [ ] Tests
+- [x] Tests
 - [ ] Doc
-- [ ] info.yaml
+- [x] info.yaml
+- [ ] Write-up
 - [ ] Submit

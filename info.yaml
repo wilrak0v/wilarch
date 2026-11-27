@@ -37,24 +37,24 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "io_out"
+  uo[1]: "mem_out"
+  uo[2]: "io_sclk"
+  uo[3]: "io_cs"
+  uo[4]: "mem_sclk"
+  uo[5]: "mem_cs"
+  uo[6]: "ena"
+  uo[7]: "rst_n"
 
   # Bidirectional pins
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+  uio[0]: "mem_cs_n"
+  uio[1]: "mem_sclk"
+  uio[2]: "mem_in"
+  uio[3]: "mem_out"
+  uio[4]: "io_cs_n"
+  uio[5]: "io_sclk"
+  uio[6]: "io_in"
+  uio[7]: "io_out"
 
 # Do not change!
 yaml_version: 6
