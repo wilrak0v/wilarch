@@ -33,8 +33,8 @@ module tb ();
   tt_um_wilrakov_wilarch user_project (
 
 `ifdef GL_TEST
-      .VDD(VDD),
-      .VSS(VSS),
+      .VPWR(VDD),
+      .VGND(VSS),
 `endif
 
       .ui_in  (ui_in),
