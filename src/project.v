@@ -1,8 +1,9 @@
 /*
- * Copyright (c) 2024 Your Name
+ * Copyright (c) 2025 Wilrak0v 
  * SPDX-License-Identifier: Apache-2.0
  */
 
+`timescale 1ns/1ps
 `default_nettype none
 
 module tt_um_wilrakov_wilarch (
