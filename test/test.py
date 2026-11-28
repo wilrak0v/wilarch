@@ -577,12 +577,12 @@ async def test_in(dut):
 
 
 @cocotb.test()
-async def test_full_stack_8_entries(dut):
+async def test_full_stack_16_entries(dut):
     p = Prog()
-    for k in range(1, 9):
+    for k in range(1, 17):
         p.push(k)
-    for _ in range(8):
+    for _ in range(16):
         p.op(OP_OUT)
     p.halt()
-    p.expect_io(*range(8, 0, -1))
+    p.expect_io(*range(16, 0, -1))
     await run(dut, p)
