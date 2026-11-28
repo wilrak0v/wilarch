@@ -579,10 +579,10 @@ async def test_in(dut):
 @cocotb.test()
 async def test_full_stack_16_entries(dut):
     p = Prog()
-    for k in range(1, 17):
+    for k in range(1, 33):
         p.push(k)
-    for _ in range(16):
+    for _ in range(32):
         p.op(OP_OUT)
     p.halt()
-    p.expect_io(*range(16, 0, -1))
+    p.expect_io(*range(32, 0, -1))
     await run(dut, p)

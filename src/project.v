@@ -53,7 +53,7 @@ module tt_um_wilrakov_wilarch (
   };
 
   cpu_core #(
-      .STACK_DEPTH(16)
+      .STACK_DEPTH(32)
   ) u_cpu_core (
       .clk (clk),
       .rst_n (rst_n),
